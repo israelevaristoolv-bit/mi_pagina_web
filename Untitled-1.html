@@ -1,0 +1,249 @@
+!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Changada - Autolavado</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+nav{
+    background:#1565c0;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    height:500px;
+    background:url('https://images.unsplash.com/photo-1607861716497-e65ab29fc7ac?auto=format&fit=crop&w=1200&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-shadow:2px 2px 5px black;
+}
+
+.hero h2{
+    font-size:3rem;
+}
+
+section{
+    padding:50px 10%;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.precios{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    width:280px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    text-align:center;
+}
+
+.card h3{
+    color:#0d47a1;
+}
+
+.precio{
+    font-size:2rem;
+    color:green;
+    margin:15px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#0d47a1;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+form{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    max-width:600px;
+    margin:auto;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+form button{
+    width:100%;
+    background:green;
+    color:white;
+    padding:15px;
+    border:none;
+    border-radius:5px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🚗 La Changada</h1>
+    <p>Tu auto limpio como nuevo</p>
+</header>
+
+<nav>
+    <a href="#galeria">Galería</a>
+    <a href="#precios">Precios</a>
+    <a href="#agendar">Agendar</a>
+</nav>
+
+<div class="hero">
+    <h2>¡El mejor autolavado de la ciudad!</h2>
+</div>
+
+<section id="galeria">
+    <h2>Autos Lavados</h2>
+    <br>
+    <div class="galeria">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="">
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7" alt="">
+        <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d" alt="">
+    </div>
+</section>
+
+<section id="precios">
+    <h2 style="text-align:center;">Nuestros Precios</h2>
+    <br>
+
+    <div class="precios">
+
+        <div class="card">
+            <h3>Lavado Básico</h3>
+            <p>Exterior completo</p>
+            <div class="precio">$120 MXN</div>
+            <a href="#agendar" class="btn">Contratar</a>
+        </div>
+
+        <div class="card">
+            <h3>Lavado Completo</h3>
+            <p>Exterior e interior</p>
+            <div class="precio">$200 MXN</div>
+            <a href="#agendar" class="btn">Contratar</a>
+        </div>
+
+        <div class="card">
+            <h3>Premium</h3>
+            <p>Lavado, encerado y detallado</p>
+            <div class="precio">$350 MXN</div>
+            <a href="#agendar" class="btn">Contratar</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="agendar">
+    <h2 style="text-align:center;">Agenda tu Servicio</h2>
+    <br>
+
+    <form action="https://formsubmit.co/tu-correo@gmail.com" method="POST">
+
+        <input type="text" name="nombre" placeholder="Nombre completo" required>
+
+        <input type="tel" name="telefono" placeholder="Teléfono" required>
+
+        <input type="date" name="fecha" required>
+
+        <textarea name="mensaje" rows="5"
+        placeholder="Escribe qué servicio deseas"></textarea>
+
+        <button type="submit">Enviar Solicitud</button>
+
+    </form>
+</section>
+
+<a class="whatsapp"
+href="https://wa.me/5210000000000?text=Hola,%20quiero%20agendar%20un%20lavado%20para%20mi%20auto"
+target="_blank">
+📱 WhatsApp
+</a>
+
+<footer>
+    <p>© 2026 La Changada - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
